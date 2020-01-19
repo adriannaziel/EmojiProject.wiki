@@ -1,8 +1,4 @@
-Welcome to the EmojiProject wiki!
-
-Welcome to the EmojiProject wiki!
-
-### This is the page devoted to emoji project :smiley: 
+### This is the Emoji Project page :smiley: 
 
 
 #### Emoji project consists of four parts:
