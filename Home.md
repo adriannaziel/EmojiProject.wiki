@@ -2,6 +2,8 @@
 
 The project was carried out as a part of Data Science studies on Faculty of Computer Science and Management at Wrocław University of Science and Technology. It was a part of courses: Social Media Analysis, Natural Language Processing and Deep Learning. 
 
+Authors: Gabriela Relikowska, Miriam Jańczak, Adrianna Zielińska, Anna Makuś 
+
 The main goal was to answer following problem questions:  
 - How do we use emojis in tweets ?
 - What are relations between emojis ? 
